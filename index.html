@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estudio Jurídico Lucas Ballini — Azul, Buenos Aires</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <span class="nav-logo-mark">LB</span>
+        <span class="nav-logo-text">Lucas Ballini</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="https://wa.me/5492214942637" target="_blank" class="nav-cta">Consultar</a>
+      <button class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span></button>
+    </div>
+    <div class="nav-drawer" id="drawer">
+      <ul>
+        <li><a href="#servicios" onclick="closeDrawer()">Servicios</a></li>
+        <li><a href="#horarios" onclick="closeDrawer()">Horarios</a></li>
+        <li><a href="#contacto" onclick="closeDrawer()">Contacto</a></li>
+        <li><a href="https://wa.me/5492214942637" target="_blank">WhatsApp</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-photo">
+      <img src="casa.jfif" alt="Estudio Jurídico Lucas Ballini" fetchpriority="high" />
+      <div class="hero-vignette"></div>
+    </div>
+    <div class="hero-body">
+      <p class="eyebrow">Estudio Jurídico</p>
+      <h1>Lucas<br><em>Ballini</em></h1>
+      <p class="hero-sub">Asesoramiento legal profesional.<br>Azul, Provincia de Buenos Aires.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5492214942637" target="_blank" class="btn-gold">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.553 4.122 1.523 5.858L.057 23.547a.75.75 0 00.921.921l5.687-1.466A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.697 9.697 0 01-4.952-1.355l-.355-.211-3.676.947.964-3.574-.231-.368A9.698 9.698 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+          WhatsApp
+        </a>
+        <a href="#servicios" class="btn-ghost">Ver servicios</a>
+      </div>
+    </div>
+    <div class="hero-line"></div>
+  </section>
+
+  <!-- VALORES -->
+  <section class="valores">
+    <div class="container valores-row">
+      <div class="valor">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M12 3L2 7l10 4 10-4-10-4z"/><path d="M2 17l10 4 10-4"/><path d="M2 12l10 4 10-4"/></svg>
+        <span>Compromiso</span>
+      </div>
+      <div class="valor-sep"></div>
+      <div class="valor">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        <span>Experiencia</span>
+      </div>
+      <div class="valor-sep"></div>
+      <div class="valor">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <span>Confidencialidad</span>
+      </div>
+      <div class="valor-sep"></div>
+      <div class="valor">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>Cercanía</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE EL ESTUDIO -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-label">
+        <span class="eyebrow">El estudio</span>
+      </div>
+      <div class="about-content">
+        <h2>Asesoramiento jurídico con vocación de servicio</h2>
+        <p>El Estudio Jurídico Lucas Ballini brinda asesoramiento legal personalizado a particulares y empresas en Azul y la región. Nuestra misión es ofrecer soluciones claras, eficientes y adaptadas a cada caso.</p>
+        <p>Acompañamos a nuestros clientes en cada etapa del proceso legal con atención profesional, discreta y comprometida.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Áreas de práctica</span>
+        <h2>Servicios</h2>
+      </div>
+      <div class="services-list">
+
+        <div class="service-item">
+          <span class="svc-num">01</span>
+          <div class="svc-body">
+            <h3>Derecho de Familia</h3>
+            <p>Divorcios, alimentos, tenencia, régimen de visitas y sucesiones.</p>
+          </div>
+          <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+
+        <div class="service-item">
+          <span class="svc-num">02</span>
+          <div class="svc-body">
+            <h3>Derecho Civil</h3>
+            <p>Contratos, responsabilidad civil, daños y perjuicios, derechos reales.</p>
+          </div>
+          <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+
+        <div class="service-item">
+          <span class="svc-num">03</span>
+          <div class="svc-body">
+            <h3>Derecho Laboral</h3>
+            <p>Despidos, reclamos laborales, accidentes de trabajo y ART.</p>
+          </div>
+          <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+
+        <div class="service-item">
+          <span class="svc-num">04</span>
+          <div class="svc-body">
+            <h3>Derecho Inmobiliario</h3>
+            <p>Compraventa, escrituraciones, hipotecas y ejecuciones.</p>
+          </div>
+          <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+
+        <div class="service-item">
+          <span class="svc-num">05</span>
+          <div class="svc-body">
+            <h3>Derecho Penal</h3>
+            <p>Defensa penal, querellas y acompañamiento en todas las instancias.</p>
+          </div>
+          <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+
+        <div class="service-item">
+          <span class="svc-num">06</span>
+          <div class="svc-body">
+            <h3>Asesoría Jurídica</h3>
+            <p>Consultas, contratos, cartas documento y trámites notariales.</p>
+          </div>
+          <svg class="svc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HORARIOS -->
+  <section class="horarios" id="horarios">
+    <div class="container horarios-grid">
+      <div class="horarios-left">
+        <span class="eyebrow light">Atención</span>
+        <h2>Horarios</h2>
+        <p>Atendemos con turno previo. Comuníquese por WhatsApp para coordinar su consulta.</p>
+        <a href="https://wa.me/5492214942637" target="_blank" class="btn-gold" style="margin-top:2rem">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.553 4.122 1.523 5.858L.057 23.547a.75.75 0 00.921.921l5.687-1.466A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.697 9.697 0 01-4.952-1.355l-.355-.211-3.676.947.964-3.574-.231-.368A9.698 9.698 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+          Pedir turno
+        </a>
+      </div>
+      <div class="horarios-right">
+        <table class="htable">
+          <tbody>
+            <tr><td class="hday">Lunes</td><td class="htime">9:00 – 18:00</td><td><span class="hbadge open">Abierto</span></td></tr>
+            <tr><td class="hday">Martes</td><td class="htime">9:00 – 18:00</td><td><span class="hbadge open">Abierto</span></td></tr>
+            <tr><td class="hday">Miércoles</td><td class="htime">9:00 – 12:00</td><td><span class="hbadge open">Abierto</span></td></tr>
+            <tr><td class="hday">Jueves</td><td class="htime">9:00 – 18:00</td><td><span class="hbadge open">Abierto</span></td></tr>
+            <tr><td class="hday">Viernes</td><td class="htime">9:00 – 18:00</td><td><span class="hbadge open">Abierto</span></td></tr>
+            <tr><td class="hday">Sábado</td><td class="htime dim">—</td><td><span class="hbadge">Cerrado</span></td></tr>
+            <tr><td class="hday">Domingo</td><td class="htime dim">—</td><td><span class="hbadge">Cerrado</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Contacto</span>
+        <h2>Encontrarnos</h2>
+      </div>
+      <div class="contacto-row">
+        <div class="cinfo">
+          <p class="cinfo-label">Dirección</p>
+          <p class="cinfo-val">Burgos 763, B7300<br>Azul, Buenos Aires</p>
+          <a href="https://maps.google.com/?q=Burgos+763+Azul+Buenos+Aires" target="_blank" class="cinfo-link">Ver en mapa →</a>
+        </div>
+        <div class="cinfo-divider"></div>
+        <div class="cinfo center-col">
+          <p class="cinfo-label">WhatsApp</p>
+          <p class="cinfo-phone">221 494-2637</p>
+          <a href="https://wa.me/5492214942637" target="_blank" class="btn-gold">Escribir ahora</a>
+        </div>
+        <div class="cinfo-divider"></div>
+        <div class="cinfo">
+          <p class="cinfo-label">Horario</p>
+          <p class="cinfo-val">Lun – Vie, 9:00 – 18:00<br><small>Miércoles hasta las 12:00</small></p>
+          <a href="#horarios" class="cinfo-link">Ver horario completo →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="nav-logo-mark small">LB</span>
+        <div>
+          <span class="footer-name">Lucas Ballini</span>
+          <span class="footer-sub">Estudio Jurídico</span>
+        </div>
+      </div>
+      <p class="footer-addr">Burgos 763 · B7300 Azul · Provincia de Buenos Aires</p>
+      <p class="footer-copy">&copy; 2026 Estudio Jurídico Lucas Ballini</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/5492214942637" target="_blank" class="wa-float" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.553 4.122 1.523 5.858L.057 23.547a.75.75 0 00.921.921l5.687-1.466A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.697 9.697 0 01-4.952-1.355l-.355-.211-3.676.947.964-3.574-.231-.368A9.698 9.698 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+  </a>
+
+  <script>
+    /* nav scroll */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 60), { passive: true });
+
+    /* mobile drawer */
+    const burger = document.getElementById('burger');
+    const drawer = document.getElementById('drawer');
+    burger.addEventListener('click', () => {
+      const open = drawer.classList.toggle('open');
+      burger.classList.toggle('active', open);
+    });
+    function closeDrawer() {
+      drawer.classList.remove('open');
+      burger.classList.remove('active');
+    }
+
+    /* smooth scroll */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+
+    /* reveal on scroll */
+    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), { threshold: 0.08 });
+    document.querySelectorAll('.service-item, .valor, .cinfo').forEach(el => { el.classList.add('fade-up'); io.observe(el); });
+  </script>
+</body>
+</html>
